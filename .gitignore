@@ -361,3 +361,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd.local-secrets.txt
+
+# Local secrets - never commit
+.local-secrets.txt
